@@ -1,0 +1,33 @@
+{
+	"notif-received": "Your request <strong>%1</strong> was received: %2",
+	"notificationType_servicedesk": "When a service desk request you opened is received",
+
+	"err-no-type": "That request type does not exist or is turned off.",
+	"err-not-a-request": "That topic is not a service desk request.",
+	"err-bad-field": "Field %1 is not valid.",
+	"err-field-label": "Field %1 needs a label.",
+	"err-field-key": "The field \"%1\" needs a key made of lowercase letters, digits and _ (starting with a letter).",
+	"err-field-options": "The field \"%1\" needs at least one option.",
+	"err-duplicate-key": "Two fields share the key \"%1\".",
+	"err-bad-condition": "\"%1\" is shown depending on a field that does not come before it.",
+	"err-template-key": "The title template uses {{%1}}, which is not a field key.",
+	"err-type-name": "The request type needs a name.",
+	"err-type-id": "The request type id may only use lowercase letters, digits and -.",
+	"err-type-category": "Pick the category requests of this type are opened in.",
+	"err-type-portal": "Pick the portal this request type belongs to.",
+	"err-no-fields": "A request type needs at least one field.",
+	"err-too-many-fields": "A request type may have at most 40 fields.",
+	"err-portal-name": "The portal needs a name.",
+	"err-portal-id": "The portal id may only use lowercase letters, digits and -.",
+	"err-portal-prefix": "The key prefix is 1–10 capital letters or digits, starting with a letter (e.g. IT).",
+	"err-portal-has-types": "Move or delete this portal's request types first.",
+
+	"err-value-required": "%1 is required.",
+	"err-value-number": "%1 must be a number.",
+	"err-value-min": "%1 must be at least %2.",
+	"err-value-max": "%1 must be at most %2.",
+	"err-value-option": "%1 has a value that is not one of its options.",
+	"err-value-date": "%1 must be a date (YYYY-MM-DD).",
+	"err-value-email": "%1 must be an email address.",
+	"err-value-url": "%1 must be a web address starting with http:// or https://."
+}

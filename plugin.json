@@ -1,0 +1,38 @@
+{
+  "id": "nodebb-plugin-servicedesk",
+  "url": "https://github.com/heknon/nodebb-servicedesk",
+  "library": "./library.js",
+  "hooks": [
+    { "hook": "static:app.load", "method": "init" },
+    { "hook": "static:api.routes", "method": "apiRoutes" },
+    { "hook": "filter:admin.header.build", "method": "adminMenu" },
+    { "hook": "filter:navigation.available", "method": "navigation" },
+    { "hook": "filter:user.notificationTypes", "method": "notificationTypes" },
+
+    { "hook": "filter:topic.create", "method": "onTopicCreate" },
+    { "hook": "action:topics.purge", "method": "onTopicPurge" },
+
+    { "hook": "filter:privileges.topics.get", "method": "onTopicPrivileges" },
+    { "hook": "filter:privileges.topics.filter", "method": "onFilterTids" },
+    { "hook": "filter:privileges.posts.filter", "method": "onFilterPids" },
+    { "hook": "filter:category.topics.get", "method": "onCategoryTopics" },
+    { "hook": "filter:category.get", "method": "onCategoryGet" },
+    { "hook": "filter:notification.push", "method": "onNotificationPush" },
+
+    { "hook": "filter:shotef.enqueue", "method": "onShotefEnqueue" },
+    { "hook": "filter:shotef.cards", "method": "onShotefCards" },
+    { "hook": "filter:shotef.ticket", "method": "onShotefTicket" }
+  ],
+  "scripts": [
+    "public/js/client.js"
+  ],
+  "css": [
+    "public/css/servicedesk.css"
+  ],
+  "templates": "templates",
+  "languages": "languages",
+  "modules": {
+    "servicedesk/form.js": "./public/js/form.js",
+    "../admin/plugins/servicedesk.js": "./public/js/admin.js"
+  }
+}

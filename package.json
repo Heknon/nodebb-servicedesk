@@ -1,0 +1,25 @@
+{
+  "name": "nodebb-plugin-servicedesk",
+  "version": "0.1.0",
+  "description": "Service desk portals for NodeBB: request types built from form templates, a portal people open requests from, private request categories, and Shotef / chat bridge / MCP integration.",
+  "main": "library.js",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "keywords": [
+    "nodebb",
+    "nodebb-plugin",
+    "service desk",
+    "helpdesk",
+    "forms",
+    "tickets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/heknon/nodebb-servicedesk"
+  },
+  "license": "MIT",
+  "nbbpm": {
+    "compatibility": "^3.0.0 || ^4.0.0"
+  }
+}
